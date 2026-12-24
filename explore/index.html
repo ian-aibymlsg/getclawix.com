@@ -1,46 +1,12 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,">
-<title>Explore Clawix | Clawix</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../explore.css">
-<body><a class="skip" href="#main">Skip to content</a>
-<header><a href="../index.html"><img width="722" height="785" src="../assets/clawix-original-logo.webp" alt="Clawix home"></a><nav aria-label="Main"><a href="../story/index.html">Our Story</a><a href="../manifesto/index.html">Manifesto</a><a href="../reflections/index.html">Reflections</a><a href="../explore/index.html" aria-current="page">Explore Clawix</a><a href="https://github.com/ClawixAI/clawix">GitHub</a></nav></header>
-<main id="main"><div class="explore">
-    <div class="opening"><div><div class="label">Explore Clawix</div>
-    <h1>Bring AI into the team.</h1>
-    <p>A self-hosted, open-source platform for coordinating AI agents and workflows.</p>
-    <i>Start with one workflow. Learn together. Grow at your own pace.</i>
-    <div class="links"><button id="start">Explore a workflow</button><a href="https://github.com/ClawixAI/clawix">View on GitHub</a></div></div>
-    <section class="ocean diagram"><h2>Illustrative workflow</h2>
-    <div class="nodes"><button aria-pressed="false" data-number="1" data-step="0" aria-controls="example">
-        <span aria-hidden="true"><svg viewBox="0 0 44 28"><circle cx="13" cy="8" r="6"/><circle cx="31" cy="8" r="6"/><path d="M3 26Q13 4 23 26M21 26Q31 4 41 26"/></svg></span>Your team</button><button aria-pressed="false" data-number="2" data-step="1" aria-controls="example">
-        <span aria-hidden="true"></span>Coordinator</button><button aria-pressed="false" data-number="3" data-step="2" aria-controls="example">
-        <span aria-hidden="true"><img src="../assets/guide.webp" alt=""></span>Research</button><button aria-pressed="false" data-number="4" data-step="3" aria-controls="example">
-        <span aria-hidden="true"><img src="../assets/guide.webp" alt=""></span>Draft</button><button aria-pressed="false" data-number="5" data-step="4" aria-controls="example">
-        <span aria-hidden="true"><img src="../assets/guide.webp" alt=""></span>Review</button><button aria-pressed="false" data-number="6" data-step="5" aria-controls="example">
-        <span aria-hidden="true">✓</span>Human review</button></div>
-    <div id="example" hidden><strong>Simulated example</strong> · Prepare a short internal briefing on learning to work with AI.
-    <div role="status"></div><div class="links"><button id="back">Back</button><button id="next">Next</button><button id="reset">Reset</button></div>
-    <a class="forward" id="continue-flow" hidden href="#capabilities">See the six capabilities</a></div></section></div>
-    <div class="pillars"><div><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 12V24H9V36M24 24H39V36"/><circle cx="24" cy="9" r="5"/><circle cx="9" cy="39" r="5"/><circle cx="39" cy="39" r="5"/></svg><div><h3>Coordinate the work</h3>Assign roles and connect tasks.</div></div><div><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M3 9H45M3 24H45M3 39H45"/><circle cx="29" cy="9" r="5"/><circle cx="14" cy="24" r="5"/><circle cx="33" cy="39" r="5"/></svg><div><h3>Define the boundaries</h3>Manage access, budgets and records.</div></div><div><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M3 15L24 5L45 15L24 25ZM3 24L24 34L45 24M3 33L24 43L45 33"/></svg><div><h3>Host it yourself</h3>Choose your environment and AI models.</div></div></div>
-    <section id="capabilities" tabindex="-1" class="ocean capabilities"><h2>Built for working together.</h2>
-    <p>The capabilities behind a coordinated, governed AI team.</p>
-    <div class="cards"><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M12 16H72M12 35H72M12 54H72M91 18h36M91 35h36M91 52h36"/><circle cx="52" cy="16" r="6"/><circle cx="29" cy="35" r="6"/><circle cx="56" cy="54" r="6"/><rect x="80" y="6" width="60" height="58" rx="9"/></svg>
-        <span><strong>Governance &amp; oversight</strong>Access roles, token budgets and audit trails.</span></summary><p>Configure role-based access and usage budgets for users or teams. Review activity records to help trace what happened. A budget or approval control still needs appropriate configuration and verification for the intended workflow.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><g transform="translate(0 0)"><path d="M2 17L24 6L46 17V51L24 63L2 51ZM2 17L24 28L46 17M24 28V63"/><image href="../assets/guide.webp" x="6" y="21" width="36" height="36"/></g><g transform="translate(50 0)"><path d="M2 17L24 6L46 17V51L24 63L2 51ZM2 17L24 28L46 17M24 28V63"/><image href="../assets/guide.webp" x="6" y="21" width="36" height="36"/></g><g transform="translate(100 0)"><path d="M2 17L24 6L46 17V51L24 63L2 51ZM2 17L24 28L46 17M24 28V63"/><image href="../assets/guide.webp" x="6" y="21" width="36" height="36"/></g></svg>
-        <span><strong>Isolated execution</strong>Separate Docker containers and resource limits.</span></summary><p>Assign agents separate execution environments with CPU and memory restrictions and constrained permissions, designed to reduce interference. Pre-warmed containers are documented to help reduce start-up delay; avoid claiming a guaranteed speed or containment outcome.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M75 26V37H32V48M75 37H118V48"/><image href="../assets/guide.webp" x="57" y="0" width="36" height="36"/><image href="../assets/guide.webp" x="14" y="34" width="36" height="36"/><image href="../assets/guide.webp" x="100" y="34" width="36" height="36"/></svg>
-        <span><strong>Multi-agent orchestration</strong>Coordinate specialist tasks and handle failures.</span></summary><p>A coordinator can divide work among agents, track dependencies, combine results and manage failures. Define the workflow and review its output rather than assume autonomous results are always correct.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><ellipse cx="75" cy="35" rx="60" ry="30"/><ellipse cx="75" cy="35" rx="44" ry="22"/><ellipse cx="75" cy="35" rx="26" ry="13"/><path d="M63 34l12-6 12 6-12 6z"/></svg>
-        <span><strong>Scoped memory</strong>Private, team and organisation-wide context.</span></summary><p>Organise persistent context into private, group and organisation levels. Select the scope suited to the work, and test that access is configured as intended.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M42 12H62L79 35H110M42 58H62L79 35H42"/><rect x="18" y="3" width="25" height="18" rx="5"/><rect x="18" y="26" width="25" height="18" rx="5"/><rect x="18" y="49" width="25" height="18" rx="5"/><image href="../assets/guide.webp" x="89" y="6" width="58" height="58"/></svg>
-        <span><strong>Model flexibility</strong>Choose supported AI models and endpoints.</span></summary><p>Configure supported providers such as Anthropic and OpenAI, or a compatible custom endpoint. A self-hosted platform can still send data to a hosted model configured by the user. Select providers, data handling and costs carefully.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M62 35H89L82 28M89 35L82 42"/><rect x="98" y="9" width="40" height="52" rx="6"/><path d="M106 33l8 8 16-17"/><rect x="10" y="12" width="20" height="20" rx="5"/><rect x="10" y="38" width="20" height="20" rx="5"/><rect x="35" y="12" width="20" height="20" rx="5"/><rect x="35" y="38" width="20" height="20" rx="5"/></svg>
-        <span><strong>Extensible skills</strong>Add tools and define approval workflows.</span></summary><p>Extend agents with modular tools or custom skills, and configure approval workflows for supported operations. Review tool access and permissions before use.</p></details></div>
-    <div class="closing"><i>Open-source. Self-hosted. Built for teams.</i> <a href="https://github.com/ClawixAI/clawix#readme">Explore the documentation →</a></div>
-    <div class="install"><a href="https://github.com/ClawixAI/clawix#quick-start">Quick Start</a> <span>Installation requires compatible hardware, a runtime and model credentials. Hosting and model providers may charge fees.</span></div></section>
-    <section class="workspace"><div class="label">Product exploration</div><h2>Step inside Clawix.</h2>
-    <p>Explore the interface in a separate demo workspace, using sample data.</p>
-    
-    <div class="preview"><div>Demo workspace</div><h3>Demo not available yet</h3>
-    <p>You can still try the simulated workflow or ask us about Clawix.</p>
-    <div class="onward"><a href="#start">Try the simulated workflow</a><a href="../contact/index.html">Contact Clawix</a></div>
-    <a href="https://github.com/ClawixAI/clawix#readme">Explore the documentation →</a></div>
-    </section></div>
-    <script type="application/json" id="steps">[{"id": "team", "title": "Your team", "description": "Define goal, sources and delivery boundaries.", "result": "Sample task: prepare a one-page internal learning brief."}, {"id": "coordinator", "title": "Coordinator", "description": "Assign roles and connect dependencies.", "result": "Research first; drafting uses the research notes; review follows the draft."}, {"id": "research", "title": "Research", "description": "Organise supplied sample material into notes.", "result": "Note: focus on one workflow, clear roles and a review step. Fictional learning example."}, {"id": "draft", "title": "Draft", "description": "Create a draft using the prior notes.", "result": "Draft: Choose a small task, assign roles and review the output before using it."}, {"id": "review", "title": "Review", "description": "Check the draft against the example notes; flag gaps.", "result": "Check: roles and review covered; specify how the team will evaluate the output."}, {"id": "human", "title": "Human review", "description": "The team decides whether to revise or accept the sample.", "result": "Illustrative decision: request a clearer evaluation step before use."}]</script><script src="../explore.js"></script></main>
-<footer><a href="../index.html"><img width="722" height="785" src="../assets/clawix-original-logo.webp" alt="Clawix home"></a><p>Clawix is an open-source, self-hosted platform for coordinating AI agents and workflows.</p><nav aria-label="Footer"><a href="../story/index.html">Our Story</a><a href="../manifesto/index.html">Manifesto</a><a href="../reflections/index.html">Reflections</a><a href="../explore/index.html" aria-current="page">Explore Clawix</a><a href="https://github.com/ClawixAI/clawix">GitHub</a><a href="../contact/index.html">Contact</a></nav><small class="ownership"><span>Clawix is owned by AIbyML SG Pte Ltd.</span><a href="https://www.aibyml.sg/privacy.html">Privacy Policy</a></small></footer>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clawix has moved</title>
+<link rel="canonical" href="https://clawix.asia/explore/">
+<script>location.replace("https://clawix.asia/explore/" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0; url=https://clawix.asia/explore/">
+</head>
+<body><p>Clawix has moved. <a href="https://clawix.asia/explore/">Continue to clawix.asia</a>.</p></body>
+</html>
